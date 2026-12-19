@@ -1,0 +1,31 @@
+name: patient_app
+description: Patient-facing Dar Care Flutter app.
+publish_to: none
+version: 1.0.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.13.4
+  flutter: ">=3.47.0"
+
+dependencies:
+  app_core: ^0.1.0
+  design_system: ^0.1.0
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  flutter_localizations:
+    sdk: flutter
+  get_it: ^9.3.0
+  go_router: ^18.2.1
+  intl: ^0.20.3
+  networking: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  default-flavor: dev
+  uses-material-design: true

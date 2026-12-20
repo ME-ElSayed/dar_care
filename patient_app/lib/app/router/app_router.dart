@@ -19,6 +19,12 @@ class _FoundationPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(body: Center(child: Text('Patient app foundation')));
+    return const Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: Text('Patient app foundation', textAlign: TextAlign.center),
+        ),
+      ),
+    );
   }
 }

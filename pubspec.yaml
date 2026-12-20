@@ -14,3 +14,27 @@ workspace:
 dev_dependencies:
   flutter_lints: ^6.0.0
   melos: ^8.11.1
+
+melos:
+  name: dar_care
+  scripts:
+    bootstrap:
+      description: Resolve dependencies for the Dart workspace.
+      run: dart pub get
+    format:
+      description: Format Dart source files in the workspace.
+      run: dart format .
+    analyze:
+      description: Analyze every workspace package.
+      exec:
+        command: flutter analyze
+        concurrency: 1
+        failFast: true
+    test:
+      description: Run Flutter tests in both apps.
+      exec:
+        command: flutter test
+        concurrency: 1
+        failFast: true
+      packageFilters:
+        scope: "*_app"

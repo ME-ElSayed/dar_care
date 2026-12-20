@@ -15,7 +15,17 @@ and a small set of shared packages.
   until verified against backend documentation.
 
 The repository uses Dart Pub workspaces and Melos 8. Run workspace commands from
-the repository root with `dart run melos <command>`.
+the repository root:
+
+```powershell
+dart run melos run bootstrap
+dart run melos run format
+dart run melos run analyze
+dart run melos run test --no-select
+```
+
+The test script targets the Patient and Caregiver apps. The format script uses
+the default Dart formatter across the workspace.
 
 ## Flutter apps
 

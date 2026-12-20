@@ -20,7 +20,14 @@ class _FoundationPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: Center(child: Text('Caregiver foundation shell')),
+      body: SafeArea(
+        child: Center(
+          child: Text(
+            'Caregiver foundation shell',
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ),
     );
   }
 }

@@ -20,12 +20,14 @@ the repository root:
 ```powershell
 dart run melos run bootstrap
 dart run melos run format
-dart run melos run analyze
-dart run melos run test --no-select
+dart run melos analyze
+dart run melos test --scope="*_app"
 ```
 
-The test script targets the Patient and Caregiver apps. The format script uses
-the default Dart formatter across the workspace.
+The analyzer checks every workspace package. The test command targets the
+Patient and Caregiver apps. Both skip implicit dependency resolution; run
+`bootstrap` after changing dependency manifests. The format script uses the
+default Dart formatter across the workspace.
 
 ## Flutter apps
 

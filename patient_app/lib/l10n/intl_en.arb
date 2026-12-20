@@ -1,1 +1,5 @@
-{}
+{
+  "@@locale": "en",
+  "appTitle": "Dar Care Patient",
+  "foundationMessage": "Patient app foundation"
+}

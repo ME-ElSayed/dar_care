@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:patient_app/l10n/generated/app_localizations.dart';
 
 GoRouter createAppRouter() {
   return GoRouter(
@@ -19,10 +20,13 @@ class _FoundationPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
+    return Scaffold(
       body: SafeArea(
         child: Center(
-          child: Text('Patient app foundation', textAlign: TextAlign.center),
+          child: Text(
+            AppLocalizations.of(context)!.foundationMessage,
+            textAlign: TextAlign.center,
+          ),
         ),
       ),
     );

@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:design_system/design_system.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get_it/get_it.dart';
 import 'package:go_router/go_router.dart';
+import 'package:patient_app/l10n/generated/app_localizations.dart';
 
 class PatientApp extends StatelessWidget {
-  const PatientApp({super.key});
+  const PatientApp({super.key, this.locale});
+
+  final Locale? locale;
 
   @override
   Widget build(BuildContext context) {
@@ -16,12 +18,14 @@ class PatientApp extends StatelessWidget {
       splitScreenMode: true,
       builder: (BuildContext context, Widget? child) {
         return MaterialApp.router(
-          title: 'Dar Care Patient',
+          onGenerateTitle: (BuildContext context) =>
+              AppLocalizations.of(context)!.appTitle,
           theme: LightTheme.theme,
           darkTheme: DarkTheme.theme,
           themeMode: ThemeMode.system,
-          localizationsDelegates: GlobalMaterialLocalizations.delegates,
-          supportedLocales: const <Locale>[Locale('ar'), Locale('en')],
+          locale: locale,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
           routerConfig: GetIt.instance<GoRouter>(),
         );
       },

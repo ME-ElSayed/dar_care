@@ -39,6 +39,10 @@ cd patient_app
 flutter run --flavor dev
 ```
 
+For the Patient app, copy `patient_app/.env.example` to `patient_app/.env`.
+The local development API URL targets the Android emulator; change it to the
+verified API host for your environment. The `.env` file is ignored by Git.
+
 The current Android application IDs use temporary `com.example` values and must
 be replaced before publishing. The Patient app follows the supplied Patient
 Figma. Caregiver product screens remain out of scope until its designs and API

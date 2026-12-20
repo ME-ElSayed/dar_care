@@ -5,7 +5,7 @@ abstract final class DarCareTypography {
 
   static TextTheme textTheme({required Color ink, required Color muted}) {
     return TextTheme(
-      displayLarge: _style(ink, 32, 1.25, FontWeight.w700),
+      displayLarge: _style(ink, 28, 40 / 28, FontWeight.w700),
       displayMedium: _style(ink, 28, 1.3, FontWeight.w700),
       displaySmall: _style(ink, 24, 1.34, FontWeight.w600),
       headlineLarge: _style(ink, 24, 1.34, FontWeight.w600),

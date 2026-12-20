@@ -6,8 +6,10 @@ import '../tokens/dar_care_radii.dart';
 import '../tokens/dar_care_spacing.dart';
 import '../tokens/dar_care_typography.dart';
 
+/// Status variant for [DarCareStatusPanel] (Figma empty 1:3056, warning 1:3124).
 enum DarCareStatusVariant { empty, warning }
 
+/// Shared empty and warning/connection-error panel with live-region semantics.
 class DarCareStatusPanel extends StatelessWidget {
   const DarCareStatusPanel({
     required this.illustration,

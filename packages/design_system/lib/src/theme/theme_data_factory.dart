@@ -22,7 +22,7 @@ ThemeData createDarCareTheme({
         onSurface: colors.ink,
         error: colors.danger,
         onError: colors.paper,
-        outline: colors.inputBorder,
+        outline: colors.line,
       );
   final textTheme = DarCareTypography.textTheme(
     ink: colors.ink,
@@ -46,9 +46,10 @@ ThemeData createDarCareTheme({
       style: FilledButton.styleFrom(
         backgroundColor: colors.brand,
         foregroundColor: colors.paper,
-        disabledBackgroundColor: colors.brand.withValues(alpha: 0.5),
-        disabledForegroundColor: colors.paper.withValues(alpha: 0.5),
+        disabledBackgroundColor: colors.blue,
+        disabledForegroundColor: colors.muted,
         minimumSize: const Size.fromHeight(54),
+        animationDuration: const Duration(milliseconds: 250),
         padding: const EdgeInsets.symmetric(
           horizontal: DarCareSpacing.lg,
           vertical: 15,
@@ -59,9 +60,29 @@ ThemeData createDarCareTheme({
         textStyle: textTheme.labelLarge,
       ),
     ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        backgroundColor: colors.paper,
+        foregroundColor: colors.brand,
+        disabledBackgroundColor: colors.paper,
+        disabledForegroundColor: colors.muted,
+        minimumSize: const Size.fromHeight(54),
+        animationDuration: const Duration(milliseconds: 250),
+        padding: const EdgeInsets.symmetric(
+          horizontal: DarCareSpacing.lg,
+          vertical: 15,
+        ),
+        side: BorderSide(color: colors.line),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(DarCareRadii.button),
+        ),
+        textStyle: textTheme.labelLarge,
+      ),
+    ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
       fillColor: colors.paper,
+      hintStyle: textTheme.bodyLarge?.copyWith(color: colors.muted),
       contentPadding: const EdgeInsets.symmetric(
         horizontal: DarCareSpacing.lg,
         vertical: 15,

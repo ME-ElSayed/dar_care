@@ -7,6 +7,8 @@ import '../theme/custom_colors_context.dart';
 import '../tokens/dar_care_radii.dart';
 import '../tokens/dar_care_spacing.dart';
 
+/// Labeled input matching Figma `Mature / Field` (1:992) with 54px height,
+/// 6px label gap, 18px radius, keyboard/autofill options, and announced errors.
 class DarCareTextFormField extends StatelessWidget {
   const DarCareTextFormField({
     required this.label,
@@ -104,6 +106,10 @@ class DarCareTextFormField extends StatelessWidget {
             },
             decoration: InputDecoration(
               hintText: hintText,
+              hintStyle: theme.textTheme.bodyLarge?.copyWith(
+                color: colors.muted,
+                fontSize: 16.sp,
+              ),
               suffixIcon: suffixIcon,
               suffixIconConstraints: BoxConstraints(
                 minWidth: math.max(48.0, 48.w),
@@ -116,7 +122,7 @@ class DarCareTextFormField extends StatelessWidget {
                 horizontal: DarCareSpacing.lg.w,
                 vertical: 15.h,
               ),
-              constraints: BoxConstraints(minHeight: math.max(48.0, 54.h)),
+              constraints: BoxConstraints(minHeight: math.max(54.0, 54.h)),
               border: _border(colors.inputBorder, 1.5),
               enabledBorder: _border(colors.inputBorder, 1.5),
               focusedBorder: _border(colors.brand, 2),

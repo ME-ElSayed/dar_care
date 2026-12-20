@@ -20,7 +20,10 @@ final class CustomColors extends ThemeExtension<CustomColors> {
     required this.houseFront,
     required this.door,
     required this.amber,
-  });
+    Color? blue,
+    Color? line,
+  }) : blue = blue ?? skeletonHighlight,
+       line = line ?? inputBorder;
 
   static const light = CustomColors(
     paper: Color(0xFFFFFFFF),
@@ -40,6 +43,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
     houseFront: Color(0xFFD3E6F5),
     door: Color(0xFFF3FBFF),
     amber: Color(0xFFF3C98B),
+    blue: Color(0xFFD6E9F8),
+    line: Color(0xFFD3E4F1),
   );
 
   static const dark = CustomColors(
@@ -60,6 +65,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
     houseFront: Color(0xFF1D3C5A),
     door: Color(0xFFCFE6F7),
     amber: Color(0xFFF3C98B),
+    blue: Color(0xFF1F4469),
+    line: Color(0xFF2F4E6D),
   );
 
   final Color paper;
@@ -79,6 +86,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
   final Color houseFront;
   final Color door;
   final Color amber;
+  final Color blue;
+  final Color line;
 
   @override
   CustomColors copyWith({
@@ -99,6 +108,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
     Color? houseFront,
     Color? door,
     Color? amber,
+    Color? blue,
+    Color? line,
   }) {
     return CustomColors(
       paper: paper ?? this.paper,
@@ -118,6 +129,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
       houseFront: houseFront ?? this.houseFront,
       door: door ?? this.door,
       amber: amber ?? this.amber,
+      blue: blue ?? this.blue,
+      line: line ?? this.line,
     );
   }
 
@@ -146,6 +159,8 @@ final class CustomColors extends ThemeExtension<CustomColors> {
       houseFront: Color.lerp(houseFront, other.houseFront, t)!,
       door: Color.lerp(door, other.door, t)!,
       amber: Color.lerp(amber, other.amber, t)!,
+      blue: Color.lerp(blue, other.blue, t)!,
+      line: Color.lerp(line, other.line, t)!,
     );
   }
 }

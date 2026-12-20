@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="390" height="600" viewBox="0 0 390 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Care Doorway sky" clip-path="url(#clip0_0_457)">
+<rect width="390" height="600" fill="url(#paint0_linear_0_457)"/>
+<circle id="Light disc" cx="195" cy="280" r="220" fill="#19334F"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_457" x1="195" y1="0" x2="195" y2="600" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A1728"/>
+<stop offset="1" stop-color="#22527C"/>
+</linearGradient>
+<clipPath id="clip0_0_457">
+<rect width="390" height="600" fill="white"/>
+</clipPath>
+</defs>
+</svg>

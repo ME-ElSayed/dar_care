@@ -109,6 +109,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Patient app foundation'**
   String get foundationMessage;
+
+  /// No description provided for @validationRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'This field is required.'**
+  String get validationRequired;
+
+  /// No description provided for @validationMinLength.
+  ///
+  /// In en, this message translates to:
+  /// **'Must be at least {min} characters.'**
+  String validationMinLength(int min);
+
+  /// No description provided for @validationMaxLength.
+  ///
+  /// In en, this message translates to:
+  /// **'Must be at most {max} characters.'**
+  String validationMaxLength(int max);
+
+  /// No description provided for @validationInvalidEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address.'**
+  String get validationInvalidEmail;
+
+  /// No description provided for @validationPasswordUppercase.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must contain at least one uppercase letter.'**
+  String get validationPasswordUppercase;
+
+  /// No description provided for @validationPasswordLowercase.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must contain at least one lowercase letter.'**
+  String get validationPasswordLowercase;
+
+  /// No description provided for @validationPasswordDigit.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must contain at least one number.'**
+  String get validationPasswordDigit;
+
+  /// No description provided for @validationPasswordSpecialChar.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must contain at least one special character.'**
+  String get validationPasswordSpecialChar;
+
+  /// No description provided for @validationPasswordsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Passwords do not match.'**
+  String get validationPasswordsDoNotMatch;
+
+  /// No description provided for @validationInvalidName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid full name.'**
+  String get validationInvalidName;
+
+  /// No description provided for @validationInvalidPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid phone number.'**
+  String get validationInvalidPhone;
+
+  /// No description provided for @validationInvalidCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid 6-character code.'**
+  String get validationInvalidCode;
 }
 
 class _AppLocalizationsDelegate

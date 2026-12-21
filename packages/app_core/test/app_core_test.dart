@@ -130,4 +130,30 @@ void main() {
       expect(nested['page'], 1);
     });
   });
+
+  group('AppLogger', () {
+    test('redacts inline Bearer tokens, sensitive data maps, and errors', () {
+      final captured = <String>[];
+
+      AppLogger.log(
+        'Request failed with Bearer secret.jwt.token',
+        data: <String, Object?>{
+          'password': 'SecretPassword123!',
+          'otp': '123456',
+          'page': 2,
+        },
+        error: Exception('Bearer another.token.value'),
+        sink: captured.add,
+      );
+
+      expect(captured, hasLength(1));
+      final entry = captured.single;
+      expect(entry, isNot(contains('secret.jwt.token')));
+      expect(entry, isNot(contains('SecretPassword123!')));
+      expect(entry, isNot(contains('123456')));
+      expect(entry, isNot(contains('another.token.value')));
+      expect(entry, contains('Bearer ${SensitiveRedactor.redactedValue}'));
+      expect(entry, contains('page: 2'));
+    });
+  });
 }

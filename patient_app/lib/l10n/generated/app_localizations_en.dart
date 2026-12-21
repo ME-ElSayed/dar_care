@@ -14,4 +14,48 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get foundationMessage => 'Patient app foundation';
+
+  @override
+  String get validationRequired => 'This field is required.';
+
+  @override
+  String validationMinLength(int min) {
+    return 'Must be at least $min characters.';
+  }
+
+  @override
+  String validationMaxLength(int max) {
+    return 'Must be at most $max characters.';
+  }
+
+  @override
+  String get validationInvalidEmail => 'Enter a valid email address.';
+
+  @override
+  String get validationPasswordUppercase =>
+      'Password must contain at least one uppercase letter.';
+
+  @override
+  String get validationPasswordLowercase =>
+      'Password must contain at least one lowercase letter.';
+
+  @override
+  String get validationPasswordDigit =>
+      'Password must contain at least one number.';
+
+  @override
+  String get validationPasswordSpecialChar =>
+      'Password must contain at least one special character.';
+
+  @override
+  String get validationPasswordsDoNotMatch => 'Passwords do not match.';
+
+  @override
+  String get validationInvalidName => 'Enter a valid full name.';
+
+  @override
+  String get validationInvalidPhone => 'Enter a valid phone number.';
+
+  @override
+  String get validationInvalidCode => 'Enter a valid 6-character code.';
 }

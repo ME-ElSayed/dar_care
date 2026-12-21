@@ -1,5 +1,31 @@
 {
   "@@locale": "en",
   "appTitle": "Dar Care Patient",
-  "foundationMessage": "Patient app foundation"
+  "foundationMessage": "Patient app foundation",
+  "validationRequired": "This field is required.",
+  "validationMinLength": "Must be at least {min} characters.",
+  "@validationMinLength": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "validationMaxLength": "Must be at most {max} characters.",
+  "@validationMaxLength": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationInvalidEmail": "Enter a valid email address.",
+  "validationPasswordUppercase": "Password must contain at least one uppercase letter.",
+  "validationPasswordLowercase": "Password must contain at least one lowercase letter.",
+  "validationPasswordDigit": "Password must contain at least one number.",
+  "validationPasswordSpecialChar": "Password must contain at least one special character.",
+  "validationPasswordsDoNotMatch": "Passwords do not match.",
+  "validationInvalidName": "Enter a valid full name.",
+  "validationInvalidPhone": "Enter a valid phone number.",
+  "validationInvalidCode": "Enter a valid 6-character code."
 }

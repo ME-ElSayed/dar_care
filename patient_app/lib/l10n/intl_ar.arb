@@ -1,5 +1,17 @@
 {
   "@@locale": "ar",
   "appTitle": "دار كير للمريض",
-  "foundationMessage": "تطبيق المريض"
+  "foundationMessage": "تطبيق المريض",
+  "validationRequired": "هذا الحقل مطلوب.",
+  "validationMinLength": "يجب أن يحتوي على {min} أحرف على الأقل.",
+  "validationMaxLength": "يجب ألا يتجاوز {max} حرفاً.",
+  "validationInvalidEmail": "أدخل بريداً إلكترونياً صحيحاً.",
+  "validationPasswordUppercase": "يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل.",
+  "validationPasswordLowercase": "يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل.",
+  "validationPasswordDigit": "يجب أن تحتوي كلمة المرور على رقم واحد على الأقل.",
+  "validationPasswordSpecialChar": "يجب أن تحتوي كلمة المرور على رمز خاص واحد على الأقل.",
+  "validationPasswordsDoNotMatch": "كلمتا المرور غير متطابقتين.",
+  "validationInvalidName": "أدخل اسماً كاملاً صحيحاً.",
+  "validationInvalidPhone": "أدخل رقم هاتف صحيحاً.",
+  "validationInvalidCode": "أدخل رمزاً صحيحاً مكوّناً من 6 أحرف."
 }

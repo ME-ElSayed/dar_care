@@ -16,6 +16,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get foundationMessage => 'Patient app foundation';
 
   @override
+  String get splashTravelMessage => 'Care is on its way to you…';
+
+  @override
+  String get splashAtDoorMessage => 'We\'re at your door';
+
+  @override
+  String get splashBrandName => 'Dar Care';
+
+  @override
+  String get splashBrandTagline => 'Care comes to your door';
+
+  @override
+  String get splashWelcomeTitle => 'Welcome';
+
+  @override
+  String get splashWelcomeSubtitle => 'Make yourself at home';
+
+  @override
   String get validationRequired => 'This field is required.';
 
   @override

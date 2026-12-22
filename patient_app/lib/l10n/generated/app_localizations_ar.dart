@@ -16,6 +16,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get foundationMessage => 'تطبيق المريض';
 
   @override
+  String get splashTravelMessage => 'الرعاية في الطريق ليك…';
+
+  @override
+  String get splashAtDoorMessage => 'وصلنا لحدّ بابك';
+
+  @override
+  String get splashBrandName => 'دار كير';
+
+  @override
+  String get splashBrandTagline => 'الرعاية تيجي لحدّ بابك';
+
+  @override
+  String get splashWelcomeTitle => 'أهلًا بيك';
+
+  @override
+  String get splashWelcomeSubtitle => 'البيت بيتك';
+
+  @override
   String get validationRequired => 'هذا الحقل مطلوب.';
 
   @override

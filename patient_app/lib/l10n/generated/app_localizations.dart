@@ -110,6 +110,42 @@ abstract class AppLocalizations {
   /// **'Patient app foundation'**
   String get foundationMessage;
 
+  /// No description provided for @splashTravelMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Care is on its way to you…'**
+  String get splashTravelMessage;
+
+  /// No description provided for @splashAtDoorMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'re at your door'**
+  String get splashAtDoorMessage;
+
+  /// No description provided for @splashBrandName.
+  ///
+  /// In en, this message translates to:
+  /// **'Dar Care'**
+  String get splashBrandName;
+
+  /// No description provided for @splashBrandTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Care comes to your door'**
+  String get splashBrandTagline;
+
+  /// No description provided for @splashWelcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome'**
+  String get splashWelcomeTitle;
+
+  /// No description provided for @splashWelcomeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Make yourself at home'**
+  String get splashWelcomeSubtitle;
+
   /// No description provided for @validationRequired.
   ///
   /// In en, this message translates to:

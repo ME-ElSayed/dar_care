@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:app_core/app_core.dart';
 import 'package:design_system/design_system.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -27,6 +26,7 @@ class _PatientSplashPageState extends State<PatientSplashPage> {
   Duration _transitionDuration = Duration.zero;
   Curve _transitionCurve = Curves.linear;
   bool _isExiting = false;
+  bool _showAtDoorMessage = true;
 
   @override
   void initState() {
@@ -63,8 +63,18 @@ class _PatientSplashPageState extends State<PatientSplashPage> {
       duration: _secondTransition,
       curve: Curves.easeOut,
     );
+    _timers.add(
+      Timer(const Duration(milliseconds: 3640), () {
+        if (!mounted) return;
+        setState(() {
+          _showAtDoorMessage = false;
+          _transitionDuration = _fourthTransition;
+          _transitionCurve = Curves.easeOut;
+        });
+      }),
+    );
     _scheduleStage(
-      at: const Duration(milliseconds: 3640),
+      at: const Duration(milliseconds: 4240),
       stage: 4,
       duration: _fourthTransition,
       curve: Curves.easeOut,
@@ -116,9 +126,7 @@ class _PatientSplashPageState extends State<PatientSplashPage> {
     final bool isDark = Theme.of(context).brightness == Brightness.dark;
     final CustomColors colors =
         Theme.of(context).extension<CustomColors>() ?? CustomColors.light;
-    AppLogger.log('PatientSplashPage build, isDark: $isDark, colors: $colors');
     return Scaffold(
-    
       backgroundColor: colors.canvas,
       body: SizedBox.expand(
         child: Semantics(
@@ -137,6 +145,7 @@ class _PatientSplashPageState extends State<PatientSplashPage> {
                 curve: _transitionCurve,
                 isDark: isDark,
                 colors: colors,
+                showAtDoorMessage: _showAtDoorMessage,
               ),
             ),
           ),

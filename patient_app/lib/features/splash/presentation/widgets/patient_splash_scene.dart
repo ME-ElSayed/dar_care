@@ -16,6 +16,7 @@ class PatientSplashScene extends StatelessWidget {
     required this.curve,
     required this.isDark,
     required this.colors,
+    required this.showAtDoorMessage,
   });
 
   static const Color _skyTop = Color(0xFF5FA9DC);
@@ -29,6 +30,7 @@ class PatientSplashScene extends StatelessWidget {
   final Curve curve;
   final bool isDark;
   final CustomColors colors;
+  final bool showAtDoorMessage;
 
   int get _frame => stage.clamp(0, 5).toInt();
 
@@ -200,6 +202,8 @@ class PatientSplashScene extends StatelessWidget {
             curve: curve,
             strings: strings,
             colors: colors,
+            showAtDoorMessage: showAtDoorMessage,
+            isDark: isDark,
           ),
         ),
       ],

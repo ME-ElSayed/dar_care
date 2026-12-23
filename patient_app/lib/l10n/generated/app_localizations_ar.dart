@@ -16,9 +16,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get foundationMessage => 'تطبيق المريض';
 
   @override
-  String get splashTravelMessage => 'الرعاية في الطريق ليك…';
-
-  @override
   String get splashAtDoorMessage => 'وصلنا لحدّ بابك';
 
   @override

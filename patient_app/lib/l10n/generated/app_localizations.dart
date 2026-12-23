@@ -110,12 +110,6 @@ abstract class AppLocalizations {
   /// **'Patient app foundation'**
   String get foundationMessage;
 
-  /// No description provided for @splashTravelMessage.
-  ///
-  /// In en, this message translates to:
-  /// **'Care is on its way to you…'**
-  String get splashTravelMessage;
-
   /// No description provided for @splashAtDoorMessage.
   ///
   /// In en, this message translates to:

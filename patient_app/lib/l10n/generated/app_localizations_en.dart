@@ -16,9 +16,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get foundationMessage => 'Patient app foundation';
 
   @override
-  String get splashTravelMessage => 'Care is on its way to you…';
-
-  @override
   String get splashAtDoorMessage => 'We\'re at your door';
 
   @override
